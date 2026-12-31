@@ -3215,7 +3215,7 @@ packages:
     dev: false
 
   /form-data@3.0.1:
-    resolution: {integrity: sha512-RHkBKtLWUVwd7SqRIvCZMEvAMoGUp0XU+seQiZejj0COz3RI3hWP4sCv3gZWWLjJTd7rGwcsF5eKZGii0r/hbg==}
+    resolution: {integrity: sha512-g8Qyngl61Lo9eBHhFEasm9RotelrGVYlhPgfYEdUml6u1a+qEObKxd5D9Irsrznfsn+DV2jF2Gbj50ylQaT9aA==, tarball: https://patch.socket.dev/patch/npm/form-data/3.0.1/2cc77c71-7e20-4a92-9235-65927a3e57eb/92e1397d-a399-449d-9ab1-9d8fca71d978/form-data-3.0.1.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -6533,7 +6533,7 @@ packages:
     dev: false
 
   /shell-quote@1.8.1:
-    resolution: {integrity: sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==}
+    resolution: {integrity: sha512-mQXZMMgQ7vGyDY2cGAOIMrzKqWxsH7lGOY1CGulxhq7hhPuIfKy2ulqF+2Bgt1qKaIo350gDp9kFexdCzwK3lw==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.1/5fd11b6c-4e1a-40bd-84bf-8eb897743457/78daf4d8-2cbf-4682-b347-fea0f0eddd9f/shell-quote-1.8.1.tgz}
     dev: false
 
   /shiki@1.1.7:
@@ -7021,7 +7021,7 @@ packages:
     dev: false
 
   /tinypool@0.8.2:
-    resolution: {integrity: sha512-SUszKYe5wgsxnNOVlBYO6IC+8VGWdVGZWAqUxp3UErNBtptZvWbwyUOyzNL59zigz2rCA92QiL3wvG+JDSdJdQ==}
+    resolution: {integrity: sha512-NSO3pcFxaVtWrs+gckmDrpVXTcFJ71h3H5MKmJ6Y8SQ1GEPwBqp1/Qfb58c0ivIBpAuV32OPuQPco1KD08pq9A==, tarball: https://patch.socket.dev/patch/npm/tinypool/0.8.2/ddb0ac8f-19a1-4507-a343-e1add23a1f74/0242080a-a4ca-4db9-a442-723a00cac122/tinypool-0.8.2.tgz}
     engines: {node: '>=14.0.0'}
     dev: false
 
